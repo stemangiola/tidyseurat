@@ -483,7 +483,7 @@ In tidyseurat, cell aggregation can be achieved using the
     ## [1] stats     graphics  grDevices utils     datasets  methods   base     
     ## 
     ## other attached packages:
-    ##  [1] future_1.83.0      tidyseurat_0.8.10  ttservice_0.5.3    Seurat_6.0.1      
+    ##  [1] future_1.83.0      tidyseurat_0.8.11  ttservice_0.5.3    Seurat_6.0.1      
     ##  [5] SeuratObject_5.4.0 sp_2.2-4           ggplot2_4.0.5      magrittr_2.0.5    
     ##  [9] purrr_1.3.0        tidyr_1.3.2        dplyr_1.2.1        knitr_1.52        
     ## 
