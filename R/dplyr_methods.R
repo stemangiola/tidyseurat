@@ -358,6 +358,8 @@ rowwise.Seurat <- function(data, ...) {
 #' @export
 left_join.Seurat <- function (x, y, by=NULL, copy=FALSE,
     suffix=c(".x", ".y"), ...) {
+    # Fix NOTEs
+    n <- NULL
 
     # Deprecation of special column names
     .cols <- if (!is.null(by)) by else colnames(y)
@@ -398,6 +400,8 @@ left_join.Seurat <- function (x, y, by=NULL, copy=FALSE,
 #' @export
 inner_join.Seurat <- function (x, y, by=NULL, copy=FALSE,
     suffix=c(".x", ".y"), ...) {
+    # Fix NOTEs
+    n <- NULL
 
     # Deprecation of special column names
     .cols <- if (!is.null(by)) by else colnames(y)
@@ -439,6 +443,8 @@ inner_join.Seurat <- function (x, y, by=NULL, copy=FALSE,
 #' @export
 right_join.Seurat <- function (x, y, by=NULL, copy=FALSE,
     suffix=c(".x", ".y"), ...) {
+    # Fix NOTEs
+    n <- NULL
 
     # Deprecation of special column names
     .cols <- if (!is.null(by)) by else colnames(y)
@@ -476,6 +482,8 @@ right_join.Seurat <- function (x, y, by=NULL, copy=FALSE,
 #' @export
 full_join.Seurat <- function (x, y, by=NULL, copy=FALSE,
     suffix=c(".x", ".y"), ...) {
+    # Fix NOTEs
+    n <- NULL
 
     # Deprecation of special column names
     .cols <- if (!is.null(by)) by else colnames(y)
