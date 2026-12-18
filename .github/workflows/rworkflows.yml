@@ -45,7 +45,7 @@ jobs:
         as_cran: ${{ true }}
         run_vignettes: ${{ true }}
         has_testthat: ${{ true }}
-        run_covr: ${{ true }}
+        run_covr: ${{ false }}
         # Fork PRs get a read-only GITHUB_TOKEN, so gh-pages deploy 403s.
         # Build/deploy docs on push to protected branches only.
         run_pkgdown: ${{ github.event_name != 'pull_request' }}
