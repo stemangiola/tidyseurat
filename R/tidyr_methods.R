@@ -36,6 +36,8 @@ unnest_seurat  <-  function(data, cols, ...,
     names_sep=NULL, names_repair="check_unique",
     .drop, .id, .sep, .preserve) {
     # Need this otherwise crashes map
+    # Fix NOTEs
+    . <- NULL
     .data_ <- data
   
     cols <- enquo(cols)

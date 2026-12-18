@@ -1,6 +1,11 @@
 \name{NEWS}
 \title{News for Package \pkg{tidyseurat}}
 
+\section{Changes in version 0.8.11}{
+\itemize{
+    \item Removed use of \code{purrr::when()}, which is defunct in purrr 1.3.0.
+}}
+
 \section{Changes in version 0.8.10}{
 \itemize{
     \item Replace defunct \code{purrr::when()} with base \code{if}/\code{else} across dplyr, tidyr, tibble, and utility methods (purrr 1.0.0+).

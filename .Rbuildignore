@@ -15,3 +15,5 @@ README.Rmd
 ^\.github$
 _pkgdown.yml
 ^tidyseurat\.Rproj$
+^cran-comments\.md$
+^CRAN-SUBMISSION$
