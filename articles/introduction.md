@@ -460,13 +460,13 @@ In tidyseurat, cell aggregation can be achieved using the
 \
 [`sessionInfo`](https://rdrr.io/r/utils/sessionInfo.html)`(``)`
 
-    ## R version 4.6.1 (2026-06-24)
+    ## R Under development (unstable) (2026-12-15 r91103)
     ## Platform: x86_64-pc-linux-gnu
-    ## Running under: Ubuntu 24.04.5 LTS
+    ## Running under: Ubuntu 26.04.1 LTS
     ## 
     ## Matrix products: default
     ## BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
-    ## LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+    ## LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
     ## 
     ## locale:
     ##  [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C              
@@ -483,50 +483,41 @@ In tidyseurat, cell aggregation can be achieved using the
     ## [1] stats     graphics  grDevices utils     datasets  methods   base     
     ## 
     ## other attached packages:
-    ##  [1] future_1.80.0      tidyseurat_0.8.10  ttservice_0.5.3    Seurat_5.6.0      
-    ##  [5] SeuratObject_5.4.0 sp_2.2-4           ggplot2_4.0.3      magrittr_2.0.5    
-    ##  [9] purrr_1.2.2        tidyr_1.3.2        dplyr_1.2.1        knitr_1.52        
+    ##  [1] future_1.83.0      tidyseurat_0.8.10  ttservice_0.5.3    Seurat_6.0.1      
+    ##  [5] SeuratObject_5.4.0 sp_2.2-4           ggplot2_4.0.5      magrittr_2.0.5    
+    ##  [9] purrr_1.3.0        tidyr_1.3.2        dplyr_1.2.1        knitr_1.52        
     ## 
     ## loaded via a namespace (and not attached):
-    ##   [1] deldir_2.0-4           pbapply_1.7-5          gridExtra_2.3.1       
-    ##   [4] rlang_1.3.0            RcppAnnoy_0.0.23       otel_0.2.0            
-    ##   [7] spatstat.geom_3.8-3    matrixStats_1.5.0      ggridges_0.5.7        
-    ##  [10] compiler_4.6.1         png_0.1-9              systemfonts_1.3.2     
-    ##  [13] vctrs_0.7.3            reshape2_1.4.5         stringr_1.6.0         
-    ##  [16] pkgconfig_2.0.3        fastmap_1.2.0          labeling_0.4.3        
-    ##  [19] utf8_1.2.6             promises_1.5.0         rmarkdown_2.32        
-    ##  [22] ragg_1.5.2             xfun_0.62              cachem_1.1.0          
-    ##  [25] jsonlite_2.0.0         goftest_1.2-3          later_1.4.8           
-    ##  [28] spatstat.utils_3.2-5   irlba_2.4.1            parallel_4.6.1        
-    ##  [31] cluster_2.1.8.3        R6_2.6.1               ica_1.0-3             
-    ##  [34] spatstat.data_3.1-9    bslib_0.12.0           stringi_1.8.9         
-    ##  [37] RColorBrewer_1.1-3     GGally_2.4.0           reticulate_1.47.0     
-    ##  [40] spatstat.univar_3.2-0  parallelly_1.48.0      lmtest_0.9-40         
-    ##  [43] jquerylib_0.1.4        scattermore_1.2        Rcpp_1.1.2            
-    ##  [46] tensor_1.5.1           future.apply_1.21.0    zoo_1.9-1             
-    ##  [49] sctransform_0.4.3      httpuv_1.6.17          Matrix_1.7-6          
-    ##  [52] splines_4.6.1          igraph_2.3.4           tidyselect_1.2.1      
-    ##  [55] abind_1.4-8            yaml_2.3.12            spatstat.random_3.5-2 
-    ##  [58] codetools_0.2-20       miniUI_0.1.2           spatstat.explore_3.8-3
-    ##  [61] listenv_1.1.0          lattice_0.23-1         tibble_3.3.1          
-    ##  [64] plyr_1.8.9             shiny_1.14.0           withr_3.0.3           
-    ##  [67] S7_0.2.2               ROCR_1.0-12            evaluate_1.0.5        
-    ##  [70] Rtsne_0.17             fastDummies_1.7.6      desc_1.4.3            
-    ##  [73] survival_3.8-12        ggstats_0.14.0         polyclip_1.10-7       
-    ##  [76] fitdistrplus_1.2-6     pillar_1.11.1          KernSmooth_2.23-27    
-    ##  [79] plotly_4.12.1          generics_0.1.4         RcppHNSW_0.7.0        
-    ##  [82] scales_1.4.0           globals_0.20.0         xtable_1.8-8          
-    ##  [85] glue_1.8.1             tools_4.6.1            data.table_1.18.6.1   
-    ##  [88] RSpectra_0.16-2        RANN_2.6.3             fs_2.1.0              
-    ##  [91] dotCall64_1.2          cowplot_1.2.0          grid_4.6.1            
-    ##  [94] nlme_3.1-171           patchwork_1.3.2        cli_3.6.6             
-    ##  [97] spatstat.sparse_3.2-0  textshaping_1.0.5      fansi_1.0.7           
-    ## [100] spam_2.11-4            viridisLite_0.4.3      uwot_0.2.5            
-    ## [103] gtable_0.3.6           sass_0.4.10            digest_0.6.39         
-    ## [106] progressr_1.1.0        ggrepel_0.9.8          htmlwidgets_1.6.4     
-    ## [109] farver_2.1.2           htmltools_0.5.9        pkgdown_2.2.1         
-    ## [112] lifecycle_1.0.5        httr_1.4.9             mime_0.13             
-    ## [115] MASS_7.3-66
+    ##  [1] tidyselect_1.2.1    viridisLite_0.4.3   farver_2.1.2       
+    ##  [4] S7_1.0.1            fastmap_1.2.0       GGally_2.5.0       
+    ##  [7] RANN_2.6.3          digest_0.6.39       dotCall64_1.2      
+    ## [10] lifecycle_1.0.5     cluster_2.1.8.3     compiler_4.7.0     
+    ## [13] rlang_1.3.0         sass_0.5.0          tools_4.7.0        
+    ## [16] utf8_1.2.6          igraph_2.3.4        yaml_2.3.12        
+    ## [19] data.table_1.18.6.1 labeling_0.4.3      htmlwidgets_1.6.4  
+    ## [22] plyr_1.8.9          RColorBrewer_1.1-3  KernSmooth_2.23-27 
+    ## [25] Rtsne_0.17          withr_3.0.3         desc_1.4.3         
+    ## [28] grid_4.7.0          fansi_1.0.7         RcppHNSW_0.7.0     
+    ## [31] fastDummies_1.7.6   progressr_1.1.0     globals_0.21.0     
+    ## [34] scales_1.4.0        MASS_7.3-66         ggridges_0.5.7     
+    ## [37] cli_3.6.6           rmarkdown_2.32      ragg_1.6.0         
+    ## [40] generics_0.1.4      otel_0.3.0          ica_1.0-3          
+    ## [43] future.apply_1.21.0 RSpectra_0.16-2     sctransform_0.4.3  
+    ## [46] httr_1.4.9          reshape2_1.4.5      pbapply_1.7-5      
+    ## [49] cachem_1.1.0        stringr_1.6.0       parallel_4.7.0     
+    ## [52] matrixStats_1.6.0   vctrs_0.7.4         Matrix_1.7-8       
+    ## [55] jsonlite_2.0.0      patchwork_1.3.2     ggrepel_0.9.8      
+    ## [58] irlba_2.4.1         scattermore_1.2     listenv_1.2.0      
+    ## [61] systemfonts_1.3.6   plotly_4.12.1       jquerylib_0.1.4    
+    ## [64] pls_2.9-0           glue_1.8.1          parallelly_1.50.0  
+    ## [67] spam_2.11-4         pkgdown_2.2.1       ggstats_0.14.0     
+    ## [70] codetools_0.2-20    uwot_0.2.5          cowplot_1.2.0      
+    ## [73] RcppAnnoy_0.0.23    stringi_1.8.9       gtable_0.3.6       
+    ## [76] tibble_3.3.1        pillar_1.11.1       htmltools_0.5.9    
+    ## [79] R6_2.6.1            textshaping_1.1.0   evaluate_1.0.5     
+    ## [82] lattice_0.23-1      png_0.1-9           bslib_0.12.0       
+    ## [85] Rcpp_1.1.2          gridExtra_2.3.1     xfun_0.64          
+    ## [88] fs_2.1.0            pkgconfig_2.0.3
 
 ## References
 
@@ -536,7 +527,7 @@ Transitional Profibrotic Macrophage.” *Nature Immunology* 20 (2):
 163–72.
 
 Butler, Andrew, Paul Hoffman, Peter Smibert, Efthymia Papalexi, and
-Rahul Satija. 2018. “Integrating Single-Cell Transcriptomic Data Across
+Rahul Satija. 2018. “Integrating Single-Cell Transcriptomic Data across
 Different Conditions, Technologies, and Species.” *Nature Biotechnology*
 36 (5): 411–20.
 

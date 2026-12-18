@@ -51,9 +51,9 @@ within a data pipe line.
 data(pbmc_small)
 pbmc_small |> glimpse()
 #> Formal class 'Seurat' [package "SeuratObject"] with 13 slots
-#>   ..@ assays      :List of 1
-#>   .. ..$ RNA:Formal class 'Assay' [package "SeuratObject"] with 8 slots
-#>   ..@ meta.data   :'data.frame': 80 obs. of  7 variables:
+#>   ..@ assays      : List of 1
+#>   .. ..$ RNA: Formal class 'Assay' [package "SeuratObject"] with 8 slots
+#>   ..@ meta.data   : 'data.frame':    80 obs. of  7 variables:
 #>   .. ..$ orig.ident     : Factor w/ 1 level "SeuratProject": 1 1 1 1 1 1 1 1 1 1 ...
 #>   .. ..$ nCount_RNA     : num [1:80] 70 85 87 127 173 70 64 72 52 100 ...
 #>   .. ..$ nFeature_RNA   : int [1:80] 47 52 50 56 53 48 36 45 36 41 ...
@@ -64,27 +64,27 @@ pbmc_small |> glimpse()
 #>   ..@ active.assay: chr "RNA"
 #>   ..@ active.ident: Factor w/ 3 levels "0","1","2": 1 1 1 1 1 1 1 1 1 1 ...
 #>   .. ..- attr(*, "names")= chr [1:80] "ATGCCAGAACGACT" "CATGGCCTGTGCAT" "GAACCTGATGAACC" "TGACTGGATTCTCA" ...
-#>   ..@ graphs      :List of 1
-#>   .. ..$ RNA_snn:Formal class 'Graph' [package "SeuratObject"] with 7 slots
+#>   ..@ graphs      : List of 1
+#>   .. ..$ RNA_snn: Formal class 'Graph' [package "SeuratObject"] with 7 slots
 #>   ..@ neighbors   : list()
-#>   ..@ reductions  :List of 2
-#>   .. ..$ pca :Formal class 'DimReduc' [package "SeuratObject"] with 9 slots
-#>   .. ..$ tsne:Formal class 'DimReduc' [package "SeuratObject"] with 9 slots
+#>   ..@ reductions  : List of 2
+#>   .. ..$ pca : Formal class 'DimReduc' [package "SeuratObject"] with 9 slots
+#>   .. ..$ tsne: Formal class 'DimReduc' [package "SeuratObject"] with 9 slots
 #>   ..@ images      : list()
 #>   ..@ project.name: chr "SeuratProject"
 #>   ..@ misc        : list()
-#>   ..@ version     :Classes 'package_version', 'numeric_version'  hidden list of 1
+#>   ..@ version     : Classes 'package_version', 'numeric_version'  hidden list of 1
 #>   .. ..$ : int [1:3] 4 0 0
-#>   ..@ commands    :List of 10
-#>   .. ..$ NormalizeData.RNA       :Formal class 'SeuratCommand' [package "SeuratObject"] with 5 slots
-#>   .. ..$ ScaleData.RNA           :Formal class 'SeuratCommand' [package "SeuratObject"] with 5 slots
-#>   .. ..$ RunPCA.RNA              :Formal class 'SeuratCommand' [package "SeuratObject"] with 5 slots
-#>   .. ..$ BuildSNN.RNA.pca        :Formal class 'SeuratCommand' [package "SeuratObject"] with 5 slots
-#>   .. ..$ FindClusters            :Formal class 'SeuratCommand' [package "SeuratObject"] with 5 slots
-#>   .. ..$ RunTSNE.pca             :Formal class 'SeuratCommand' [package "SeuratObject"] with 5 slots
-#>   .. ..$ JackStraw.RNA.pca       :Formal class 'SeuratCommand' [package "SeuratObject"] with 5 slots
-#>   .. ..$ ScoreJackStraw.pca      :Formal class 'SeuratCommand' [package "SeuratObject"] with 5 slots
-#>   .. ..$ ProjectDim.RNA.pca      :Formal class 'SeuratCommand' [package "SeuratObject"] with 5 slots
-#>   .. ..$ FindVariableFeatures.RNA:Formal class 'SeuratCommand' [package "SeuratObject"] with 5 slots
+#>   ..@ commands    : List of 10
+#>   .. ..$ NormalizeData.RNA       : Formal class 'SeuratCommand' [package "SeuratObject"] with 5 slots
+#>   .. ..$ ScaleData.RNA           : Formal class 'SeuratCommand' [package "SeuratObject"] with 5 slots
+#>   .. ..$ RunPCA.RNA              : Formal class 'SeuratCommand' [package "SeuratObject"] with 5 slots
+#>   .. ..$ BuildSNN.RNA.pca        : Formal class 'SeuratCommand' [package "SeuratObject"] with 5 slots
+#>   .. ..$ FindClusters            : Formal class 'SeuratCommand' [package "SeuratObject"] with 5 slots
+#>   .. ..$ RunTSNE.pca             : Formal class 'SeuratCommand' [package "SeuratObject"] with 5 slots
+#>   .. ..$ JackStraw.RNA.pca       : Formal class 'SeuratCommand' [package "SeuratObject"] with 5 slots
+#>   .. ..$ ScoreJackStraw.pca      : Formal class 'SeuratCommand' [package "SeuratObject"] with 5 slots
+#>   .. ..$ ProjectDim.RNA.pca      : Formal class 'SeuratCommand' [package "SeuratObject"] with 5 slots
+#>   .. ..$ FindVariableFeatures.RNA: Formal class 'SeuratCommand' [package "SeuratObject"] with 5 slots
 #>   ..@ tools       : list()
 ```
