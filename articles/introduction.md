@@ -460,7 +460,7 @@ In tidyseurat, cell aggregation can be achieved using the
 \
 [`sessionInfo`](https://rdrr.io/r/utils/sessionInfo.html)`(``)`
 
-    ## R Under development (unstable) (2026-12-15 r91103)
+    ## R Under development (unstable) (2026-12-23 r91149)
     ## Platform: x86_64-pc-linux-gnu
     ## Running under: Ubuntu 26.04.1 LTS
     ## 
@@ -483,9 +483,9 @@ In tidyseurat, cell aggregation can be achieved using the
     ## [1] stats     graphics  grDevices utils     datasets  methods   base     
     ## 
     ## other attached packages:
-    ##  [1] future_1.83.0      tidyseurat_0.8.11  ttservice_0.5.3    Seurat_6.0.1      
+    ##  [1] future_1.83.0      tidyseurat_0.8.12  ttservice_0.5.3    Seurat_6.0.1      
     ##  [5] SeuratObject_5.4.0 sp_2.2-4           ggplot2_4.0.5      magrittr_2.0.5    
-    ##  [9] purrr_1.3.0        tidyr_1.3.2        dplyr_1.2.1        knitr_1.52        
+    ##  [9] purrr_1.3.0        tidyr_1.3.2        dplyr_1.2.1        knitr_1.53        
     ## 
     ## loaded via a namespace (and not attached):
     ##  [1] tidyselect_1.2.1    viridisLite_0.4.3   farver_2.1.2       
@@ -498,15 +498,15 @@ In tidyseurat, cell aggregation can be achieved using the
     ## [22] plyr_1.8.9          RColorBrewer_1.1-3  KernSmooth_2.23-27 
     ## [25] Rtsne_0.17          withr_3.0.3         desc_1.4.3         
     ## [28] grid_4.7.0          fansi_1.0.7         RcppHNSW_0.7.0     
-    ## [31] fastDummies_1.7.6   progressr_1.1.0     globals_0.21.0     
+    ## [31] fastDummies_1.7.6   progressr_1.2.0     globals_0.21.0     
     ## [34] scales_1.4.0        MASS_7.3-66         ggridges_0.5.7     
-    ## [37] cli_3.6.6           rmarkdown_2.32      ragg_1.6.0         
+    ## [37] cli_3.6.6           rmarkdown_2.33      ragg_1.6.0         
     ## [40] generics_0.1.4      otel_0.3.0          ica_1.0-3          
     ## [43] future.apply_1.21.0 RSpectra_0.16-2     sctransform_0.4.3  
     ## [46] httr_1.4.9          reshape2_1.4.5      pbapply_1.7-5      
     ## [49] cachem_1.1.0        stringr_1.6.0       parallel_4.7.0     
     ## [52] matrixStats_1.6.0   vctrs_0.7.4         Matrix_1.7-8       
-    ## [55] jsonlite_2.0.0      patchwork_1.3.2     ggrepel_0.9.8      
+    ## [55] jsonlite_2.1.0      patchwork_1.3.2     ggrepel_0.9.8      
     ## [58] irlba_2.4.1         scattermore_1.2     listenv_1.2.0      
     ## [61] systemfonts_1.3.6   plotly_4.12.1       jquerylib_0.1.4    
     ## [64] pls_2.9-0           glue_1.8.1          parallelly_1.50.0  
@@ -521,7 +521,7 @@ In tidyseurat, cell aggregation can be achieved using the
 
 ## References
 
-Aran, Dvir, Agnieszka P Looney, Leqian Liu, et al. 2019.
+Aran, Dvir, Agnieszka P. Looney, Leqian Liu, et al. 2019.
 “Reference-Based Analysis of Lung Single-Cell Sequencing Reveals a
 Transitional Profibrotic Macrophage.” *Nature Immunology* 20 (2):
 163–72.
