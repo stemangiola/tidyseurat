@@ -1,6 +1,11 @@
 \name{NEWS}
 \title{News for Package \pkg{tidyseurat}}
 
+\section{Changes in version 0.8.12}{
+\itemize{
+    \item Fixed the plotly tests, which failed with jsonlite 2.1.0. Package functions are unchanged.
+}}
+
 \section{Changes in version 0.8.11}{
 \itemize{
     \item Removed use of \code{purrr::when()}, which is defunct in purrr 1.3.0.
